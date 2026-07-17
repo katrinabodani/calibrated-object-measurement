@@ -25,6 +25,8 @@ from torchvision.models.detection.faster_rcnn import FastRCNNPredictor
 from torchvision.models.detection.mask_rcnn import MaskRCNNPredictor
 
 
+import utils.transport
+import utils.session
 def build_model(num_classes, min_size, max_size):
     model = maskrcnn_resnet50_fpn(weights=None, weights_backbone=None,
                                   min_size=min_size, max_size=max_size)
